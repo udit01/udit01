@@ -41,7 +41,7 @@ Previously shipped on-device computer vision models to millions of Samsung smart
 
 ## Career at Samsung Research (2020 - Present)
 
-**Agentic AI Engineer, AI Core Team** (2025 - Present)
+**Agentic AI Engineer, AI Core Team** (2026 - Present)
 Post-training pipelines, RL for LLMs, distillation, agent evaluation frameworks.
 
 **Computer Vision Engineer, Digital Appliances R&D** (2023 - 2025)
