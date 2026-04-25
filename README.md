@@ -1,102 +1,86 @@
 <div align="center">
-  <img src="res/about3.jpg" width="600" height="300" >
+  <img src="res/about3.jpg" width="600" height="300">
   <h1>Udit Jain</h1>
-  <p><strong>Computer Vision Engineer & AI Specialist</strong></p>
+  <p><strong>Agentic AI Engineer | LLM Post-Training | Samsung Research AI Core Team</strong></p>
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-udit01.github.io-brightgreen?style=for-the-badge&logo=github)](https://udit01.github.io)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uditjainiitd/)
   [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uditjainiitd@gmail.com)
 </div>
 
-## 👋 About Me
+---
 
-I'm a Computer Vision Engineer at Samsung Research specializing in AI model development for next-generation smart appliances. With experience spanning Samsung Research, Harvard University, Kyutech Institute of Technology, and Indian Institute of Technology. I combine deep technical expertise with a passion for creating practical AI solutions that enhance everyday experiences.
+## About
 
-- 🔭 Currently working on vision-based AI models for Samsung's Smart Refrigerators
-- 🌱 Specializing in on-device AI optimization, NPU deployment, and computer vision
-- 🌍 Based in Seoul, South Korea
-- 💼 Professional focus on edge AI, model optimization, and real-time computer vision systems
+AI engineer at Samsung Research's AI Core Team in Seoul, building agentic AI systems through LLM post-training, reinforcement learning, and knowledge distillation. IIT Delhi CS, CGPA 9.10.
 
-## 🛠️ Technical Expertise
+Previously shipped on-device computer vision models to millions of Samsung smart appliance users and ran health data analysis across Samsung Health's 200M+ user dataset.
 
-### AI & Computer Vision
-- Deep Learning: TensorFlow, PyTorch, Keras
-- Computer Vision: OpenCV, object detection, segmentation
-- Model Optimization: TensorFlow Lite, quantization, NPU deployment
-- Natural Language Processing: SpaCy, NLTK, KlonPY
+## What I Work On
 
-### Cloud & Data Engineering
-- AWS: S3, EMR, Glue, Athena, IAM
-- Big Data: Spark, Hadoop, PySpark
-- Data Visualization: Apache Superset, Matplotlib
+**LLM Post-Training & Alignment** — End-to-end SFT, RLHF, and DPO pipelines for instruction following and safety alignment of large language models.
 
-### Software Development
-- Languages: Python, Java, Kotlin, C/C++
-- Mobile: Android SDK, Jetpack Compose
-- Architecture: Clean Architecture, MVVM
+**Reinforcement Learning for LLMs** — Reward modeling, policy optimization (PPO variants), process-level and outcome-level reward signals for improving reasoning, planning, and agentic task completion.
 
-## 🏆 Featured Projects
+**Knowledge Distillation** — Transferring frontier-model capabilities to deployable student models while maintaining benchmark performance at lower compute and latency.
 
-### [Samsung Digital Appliances AI](https://udit01.github.io/tabs/projects.html)
-Developed vision-based AI models for Samsung's next-gen smart refrigerators, enabling real-time food recognition and inventory management. Optimized for on-device deployment with <40MB size, <70ms latency, and >90% accuracy.
+**Agent Evaluation** — Multi-turn evaluation pipelines and benchmark suites for tool use, long-context reasoning, and autonomous task completion at scale.
 
-### [Samsung Health Research Platform](https://news.samsung.com/global/samsung-electronics-unveils-samsung-health-research-stack)
-Architected and deployed a comprehensive health research application connecting Samsung devices with medical research institutions. Implemented using Kotlin, Android Framework, and Node.js with Clean Architecture principles.
+**Training Infrastructure** — Distributed training with NeMo on multi-node GPU clusters. Large-scale inference and evaluation with vLLM.
 
-### [Unbinding Bodies Art Exhibition](https://www.hwia.kim/unbinding-bodies)
-Designed end-to-end Computer Vision software for an interactive art exhibition, creating systems that track visitors' faces and control robot arm movements in real-time.
+## Technical Stack
 
-### [Global Sleep Health Study](https://news.samsung.com/global/understanding-sleep-how-our-sleeping-habits-changed-over-the-pandemic)
-Led data analysis on Samsung Health's 200M+ user database, revealing critical insights into global sleep patterns during the COVID-19 pandemic. Featured in international media and scientific publications.
+| Area | Technologies |
+|------|-------------|
+| LLM Training | NeMo, vLLM, PyTorch, Hugging Face Transformers, PEFT/LoRA |
+| Methods | SFT, RLHF, DPO, PPO, reward modeling, knowledge distillation |
+| Computer Vision | OpenCV, TensorFlow, object detection, segmentation, NPU optimization |
+| Data & Cloud | AWS (S3, EMR, Glue, Athena), Spark, BigQuery, Apache Superset |
+| Languages | Python, C/C++, Kotlin, Java |
+| Systems | Distributed GPU clusters, Docker, Linux kernel, FPGA |
 
-## 🌐 International Experience
+## Career at Samsung Research (2020 - Present)
 
-- **Samsung Research** - Seoul, South Korea (2020-Present)
-- **Harvard University, Visual Computing Group** - Massachusetts, USA (Remote, 2020)
-- **Kyutech Institute of Technology, Shibata Labs** - Fukuoka, Japan (2018)
+**Agentic AI Engineer, AI Core Team** (2026 - Present)
+Post-training pipelines, RL for LLMs, distillation, agent evaluation frameworks.
 
-## 📫 Let's Connect
+**Computer Vision Engineer, Digital Appliances R&D** (2023 - 2025)
+On-device food recognition for smart refrigerators — <40MB model, <70ms inference, >90% accuracy on NPU. Showcased at CES 2024. [Product Video](https://www.youtube.com/watch?v=239uUZCIuqU)
 
-I'm always open to discussing AI research, computer vision projects, or potential collaborations. Feel free to reach out through [LinkedIn](https://www.linkedin.com/in/uditjain01/) or visit my [portfolio website](https://udit01.github.io) to learn more about my work.
+**Software Engineer, Data Service Lab** (2022 - 2023)
+Built Samsung Health Research Application connecting devices to clinical research. Won UX Design Award 2023. [Press Release](https://research.samsung.com/news/Samsung-Health-Stack-Wins-UX-Design-Award-2023-for-Design-Excellence)
 
-## 🔍 Current Focus
+**Data Science Engineer, Data Intelligence Lab** (2020 - 2022)
+Health data analysis on 200M+ users (300TB on AWS). Global sleep study featured on [Korean national TV](https://www.youtube.com/watch?v=6yaVXXMIb6o) and [Samsung Newsroom](https://news.samsung.com/global/understanding-sleep-how-our-sleeping-habits-changed-over-the-pandemic).
 
-I'm currently exploring advanced techniques in:
-- Real-time object detection and segmentation for edge devices
-- Neural Processing Unit (NPU) optimization strategies
-- Out-of-distribution detection for robust AI systems
-- Computer vision applications in interactive art and installations
+## Research
 
+- **Harvard University, Visual Computing Group** (2020) — Differentiable rendering, GPU-accelerated Monte Carlo simulation
+- **Samsung Research, Data Analytics Lab** (2019) — Multilingual NLP for semantic extraction from B2C communications
+- **Kyutech Institute of Technology, Japan** (2018) — Elderly care robotics with Mask R-CNN + Baxter robot. Featured on Japanese National TV.
 
+**Publications:**
+- [APEX: Adaptive Ext4 File System for Enhanced Data Recoverability](https://arxiv.org/abs/1910.01642) — IEEE Cloud Computing 2019
+- [Transformative Effects of IoT, Blockchain and AI on Cloud Computing](https://arxiv.org/abs/1911.01941) — cs.DC 2019
 
-<br />
+## Selected Achievements
 
+| | |
+|---|---|
+| **KVPY Fellowship** | All India Rank **3** / 500,000 students (IISc Bangalore, 2015) |
+| **JEE Advanced** | All India Rank **81** / 200,000 qualified (2016) |
+| **IIT Delhi** | B.Tech CS, CGPA **9.10**/10.0, Institute Merit Award (top 7%) |
+| **Samsung** | Best Paper Award (2022), AI & Cloud certifications, Data Science L2 |
+| **Physics Olympiad** | National Top 35, Gold Medal (HBCSE-Bombay) |
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="Sass" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Gatsby" width="26px" src="https://raw.githubusercontent.com/github/explore/e94815998e4e0713912fed477a1f346ec04c3da2/topics/gatsby/gatsby.png" />
-<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="Deno" width="26px" src="https://raw.githubusercontent.com/github/explore/361e2821e2dea67711cde99c9c40ed357061cf27/topics/deno/deno.png" />
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+## What's Next
 
-<br />
+Building toward the intersection of agentic AI systems and real-world deployment at scale. Interested in the full stack of post-training — from reward signal design to evaluation infrastructure to production serving. Long-term: building something of my own.
 
+---
 
-[website]: http://udit01.github.io
-<!-- [course]: http://vsCodeHero.com -->
-<!-- [twitter]: https://twitter.com/codeSTACKr -->
-[youtube]: https://www.youtube.com/channel/UC2umyIiPGNbK7qRQRFvi8KQ
-<!-- [instagram]: https://instagram.com/codeSTACKr -->
-[linkedin]: https://www.linkedin.com/in/uditjainiitd/
-[email]: mailto:uditjainiitd@gmail.com
+<div align="center">
 
+  [![Portfolio](https://img.shields.io/badge/udit01.github.io-000?style=flat&logo=github)](https://udit01.github.io)
+
+</div>
